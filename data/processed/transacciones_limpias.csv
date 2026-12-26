@@ -1,0 +1,443 @@
+id_transaccion,fecha_transaccion,id_cliente,nombre_cliente,id_sucursal,sucursal,id_producto,producto,categoria,cantidad,precio_unitario,monto_total,metodo_pago,estado
+TX-2025001,2026-10-17,CLI-004,María Elena Torres Chávez,SUC-01,Lima Centro,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,3,195.00,585.00,Tarjeta Débito,Completada
+TX-2025002,2025-05-23,CLI-004,María Elena Torres Chávez,SUC-06,Trujillo,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,1,195.00,195.00,Efectivo,Completada
+TX-2025003,2025-02-02,CLI-001,Carlos Mendoza Quispe,SUC-01,Lima Centro,PRD-004,Teclado Mecánico Redragon,Accesorios,2,165.00,330.00,Efectivo,Pendiente
+TX-2025004,2025-01-28,CLI-018,Alejandra Reyes Mendoza,SUC-02,Lima Norte,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,4,195.00,780.00,Tarjeta Débito,Completada
+TX-2025005,2026-08-27,CLI-009,Ricardo Ramírez León,SUC-01,Lima Centro,PRD-013,Webcam Full HD 1080p,Accesorios,2,140.00,280.00,Yape / Plin,Completada
+TX-2025008,2025-02-14,CLI-015,Mateo Silva Romero,SUC-05,Arequipa,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,4,620.00,2480.00,Tarjeta Crédito,Pendiente
+TX-2025009,2025-10-28,CLI-020,Natalia Ponce Aguilar,SUC-03,Lima Sur,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Tarjeta Crédito,Completada
+TX-2025010,2026-11-09,CLI-008,Sofía Navarro Morales,SUC-03,Lima Sur,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,2,620.00,1240.00,Tarjeta Crédito,Completada
+TX-2025011,2025-10-12,CLI-015,Mateo Silva Romero,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,3,380.00,1140.00,Tarjeta Débito,Completada
+TX-2025012,2025-12-30,CLI-007,Diego Alejandro Flores Díaz,SUC-06,Trujillo,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Efectivo,Completada
+TX-2025013,2026-07-01,CLI-008,Sofía Navarro Morales,SUC-02,Lima Norte,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,4,290.00,1160.00,Transferencia,Pendiente
+TX-2025014,2025-08-13,CLI-011,Fernando Quispe Mamani,SUC-01,Lima Centro,PRD-004,Teclado Mecánico Redragon,Accesorios,1,165.00,165.00,Transferencia,Completada
+TX-2025015,2025-10-02,CLI-003,Jorge Luis Paredes Vega,SUC-02,Lima Norte,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,3,38.00,114.00,Tarjeta Débito,Completada
+TX-2025016,2026-02-10,CLI-015,Mateo Silva Romero,SUC-02,Lima Norte,PRD-005,Impresora Multifuncional Epson L3250,Oficina,2,780.00,1560.00,Tarjeta Débito,Pendiente
+TX-2025017,2026-07-06,CLI-009,Ricardo Ramírez León,SUC-06,Trujillo,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,4,240.00,960.00,Efectivo,Completada
+TX-2025018,2026-01-06,CLI-008,Sofía Navarro Morales,SUC-02,Lima Norte,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,4,135.00,540.00,Tarjeta Crédito,Completada
+TX-2025019,2025-04-23,CLI-005,Andrés Castillo Huamán,SUC-06,Trujillo,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Efectivo,Completada
+TX-2025020,2026-01-30,CLI-013,Sebastián López Medina,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,3,290.00,870.00,Efectivo,Completada
+TX-2025021,2026-11-28,CLI-004,María Elena Torres Chávez,SUC-06,Trujillo,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,3,38.00,114.00,Transferencia,Completada
+TX-2025022,2025-10-28,CLI-014,Paula Castro Espinoza,SUC-02,Lima Norte,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,1,290.00,290.00,Transferencia,Pendiente
+TX-2025023,2025-07-02,CLI-017,Renato Chávez Delgado,SUC-01,Lima Centro,PRD-014,Escritorio Melamina 120cm,Oficina,3,380.00,1140.00,Efectivo,Pendiente
+TX-2025024,2025-07-23,CLI-005,Andrés Castillo Huamán,SUC-03,Lima Sur,PRD-013,Webcam Full HD 1080p,Accesorios,2,140.00,280.00,Efectivo,Pendiente
+TX-2025025,2025-01-01,CLI-020,Natalia Ponce Aguilar,SUC-03,Lima Sur,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,1,290.00,290.00,Tarjeta Crédito,Completada
+TX-2025026,2025-11-11,CLI-008,Sofía Navarro Morales,SUC-01,Lima Centro,PRD-004,Teclado Mecánico Redragon,Accesorios,1,165.00,165.00,Tarjeta Crédito,Completada
+TX-2025027,2025-03-12,CLI-018,Alejandra Reyes Mendoza,SUC-02,Lima Norte,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Efectivo,Completada
+TX-2025028,2025-09-29,CLI-017,Renato Chávez Delgado,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,2,310.00,620.00,Efectivo,Completada
+TX-2025031,2026-08-26,CLI-018,Alejandra Reyes Mendoza,SUC-02,Lima Norte,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Tarjeta Crédito,Completada
+TX-2025032,2026-10-09,CLI-002,Lucía Fernández Rojas,SUC-02,Lima Norte,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,1,620.00,620.00,Transferencia,Completada
+TX-2025033,2026-06-11,CLI-008,Sofía Navarro Morales,SUC-03,Lima Sur,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Tarjeta Débito,Pendiente
+TX-2025055,2025-05-16,CLI-019,Luis Ángel Soto Cabrera,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Yape / Plin,Completada
+TX-2025035,2025-07-14,CLI-004,María Elena Torres Chávez,SUC-01,Lima Centro,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Transferencia,Completada
+TX-2025036,2026-02-25,CLI-015,Mateo Silva Romero,SUC-06,Trujillo,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,1,2450.00,2450.00,Tarjeta Crédito,Completada
+TX-2025037,2025-12-14,CLI-004,María Elena Torres Chávez,SUC-02,Lima Norte,PRD-004,Teclado Mecánico Redragon,Accesorios,2,165.00,330.00,Efectivo,Completada
+TX-2025038,2025-05-24,CLI-014,Paula Castro Espinoza,SUC-02,Lima Norte,PRD-005,Impresora Multifuncional Epson L3250,Oficina,4,780.00,3120.00,Tarjeta Débito,Completada
+TX-2025039,2026-03-30,CLI-018,Alejandra Reyes Mendoza,SUC-01,Lima Centro,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,1,2450.00,2450.00,Tarjeta Crédito,Completada
+TX-2025040,2025-06-20,CLI-014,Paula Castro Espinoza,SUC-04,Huacho,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Yape / Plin,Completada
+TX-2025041,2025-06-18,CLI-013,Sebastián López Medina,SUC-01,Lima Centro,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,3,310.00,930.00,Yape / Plin,Completada
+TX-2025042,2026-03-10,CLI-018,Alejandra Reyes Mendoza,SUC-06,Trujillo,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,4,195.00,780.00,Tarjeta Débito,Completada
+TX-2025043,2025-10-31,CLI-007,Diego Alejandro Flores Díaz,SUC-01,Lima Centro,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Transferencia,Completada
+TX-2025044,2025-02-21,CLI-019,Luis Ángel Soto Cabrera,SUC-04,Huacho,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,2,135.00,270.00,Tarjeta Crédito,Pendiente
+TX-2025046,2025-05-03,CLI-019,Luis Ángel Soto Cabrera,SUC-02,Lima Norte,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Efectivo,Completada
+TX-2025047,2026-03-06,CLI-019,Luis Ángel Soto Cabrera,SUC-05,Arequipa,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Transferencia,Completada
+TX-2025048,2026-11-17,CLI-011,Fernando Quispe Mamani,SUC-02,Lima Norte,PRD-005,Impresora Multifuncional Epson L3250,Oficina,4,780.00,3120.00,Tarjeta Débito,Completada
+TX-2025050,2025-04-13,CLI-003,Jorge Luis Paredes Vega,SUC-05,Arequipa,PRD-004,Teclado Mecánico Redragon,Accesorios,3,165.00,495.00,Tarjeta Débito,Completada
+TX-2025051,2025-03-12,CLI-008,Sofía Navarro Morales,SUC-03,Lima Sur,PRD-005,Impresora Multifuncional Epson L3250,Oficina,2,780.00,1560.00,Yape / Plin,Pendiente
+TX-2025052,2025-11-06,CLI-020,Natalia Ponce Aguilar,SUC-06,Trujillo,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,1,135.00,135.00,Efectivo,Completada
+TX-2025053,2026-11-11,CLI-004,María Elena Torres Chávez,SUC-02,Lima Norte,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Tarjeta Crédito,Pendiente
+TX-2025054,2025-06-09,CLI-009,Ricardo Ramírez León,SUC-03,Lima Sur,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Transferencia,Completada
+TX-2025056,2026-10-12,CLI-014,Paula Castro Espinoza,SUC-03,Lima Sur,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,1,2450.00,2450.00,Transferencia,Completada
+TX-2025057,2026-10-15,CLI-009,Ricardo Ramírez León,SUC-02,Lima Norte,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,4,195.00,780.00,Efectivo,Completada
+TX-2025058,2026-07-29,CLI-001,Carlos Mendoza Quispe,SUC-01,Lima Centro,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,2,620.00,1240.00,Efectivo,Completada
+TX-2025059,2026-01-14,CLI-019,Luis Ángel Soto Cabrera,SUC-05,Arequipa,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Tarjeta Débito,Completada
+TX-2025061,2026-11-14,CLI-004,María Elena Torres Chávez,SUC-03,Lima Sur,PRD-013,Webcam Full HD 1080p,Accesorios,4,140.00,560.00,Efectivo,Completada
+TX-2025063,2025-12-07,CLI-014,Paula Castro Espinoza,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,2,380.00,760.00,Transferencia,Completada
+TX-2025064,2025-04-21,CLI-013,Sebastián López Medina,SUC-01,Lima Centro,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Tarjeta Débito,Completada
+TX-2025066,2026-11-07,CLI-007,Diego Alejandro Flores Díaz,SUC-04,Huacho,PRD-006,Silla Ergonómica Ejecutiva,Oficina,3,490.00,1470.00,Tarjeta Crédito,Completada
+TX-2025067,2025-12-26,CLI-017,Renato Chávez Delgado,SUC-04,Huacho,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,3,110.00,330.00,Tarjeta Crédito,Completada
+TX-2025068,2025-09-25,CLI-006,Valeria Gutiérrez Salazar,SUC-05,Arequipa,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Tarjeta Crédito,Pendiente
+TX-2025069,2026-03-21,CLI-012,Gabriela Sánchez Cruz,SUC-06,Trujillo,PRD-013,Webcam Full HD 1080p,Accesorios,3,140.00,420.00,Yape / Plin,Pendiente
+TX-2025070,2026-06-08,CLI-004,María Elena Torres Chávez,SUC-04,Huacho,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,2,38.00,76.00,Transferencia,Completada
+TX-2025072,2025-03-13,CLI-011,Fernando Quispe Mamani,SUC-05,Arequipa,PRD-006,Silla Ergonómica Ejecutiva,Oficina,1,490.00,490.00,Transferencia,Pendiente
+TX-2025073,2025-11-13,CLI-014,Paula Castro Espinoza,SUC-03,Lima Sur,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,3,310.00,930.00,Efectivo,Completada
+TX-2025074,2025-07-16,CLI-014,Paula Castro Espinoza,SUC-06,Trujillo,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,2,310.00,620.00,Efectivo,Pendiente
+TX-2025075,2025-11-05,CLI-013,Sebastián López Medina,SUC-05,Arequipa,PRD-014,Escritorio Melamina 120cm,Oficina,1,380.00,380.00,Transferencia,Completada
+TX-2025076,2025-08-04,CLI-014,Paula Castro Espinoza,SUC-05,Arequipa,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,3,240.00,720.00,Yape / Plin,Completada
+TX-2025077,2026-03-29,CLI-007,Diego Alejandro Flores Díaz,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Tarjeta Crédito,Completada
+TX-2025078,2026-06-12,CLI-020,Natalia Ponce Aguilar,SUC-03,Lima Sur,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,2,620.00,1240.00,Transferencia,Completada
+TX-2025079,2025-07-23,CLI-005,Andrés Castillo Huamán,SUC-01,Lima Centro,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,2,2450.00,4900.00,Yape / Plin,Pendiente
+TX-2025080,2025-03-16,CLI-015,Mateo Silva Romero,SUC-04,Huacho,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,2,38.00,76.00,Yape / Plin,Completada
+TX-2025081,2026-02-14,CLI-008,Sofía Navarro Morales,SUC-02,Lima Norte,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,1,110.00,110.00,Tarjeta Crédito,Completada
+TX-2025082,2025-08-13,CLI-006,Valeria Gutiérrez Salazar,SUC-06,Trujillo,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,4,135.00,540.00,Tarjeta Crédito,Pendiente
+TX-2025083,2025-09-13,CLI-004,María Elena Torres Chávez,SUC-04,Huacho,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Efectivo,Pendiente
+TX-2025085,2025-06-12,CLI-016,Daniela Ortiz Peña,SUC-04,Huacho,PRD-005,Impresora Multifuncional Epson L3250,Oficina,2,780.00,1560.00,Transferencia,Pendiente
+TX-2025087,2025-10-06,CLI-011,Fernando Quispe Mamani,SUC-03,Lima Sur,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,1,38.00,38.00,Tarjeta Débito,Completada
+TX-2025088,2025-08-25,CLI-013,Sebastián López Medina,SUC-06,Trujillo,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,2,55.00,110.00,Tarjeta Crédito,Completada
+TX-2025089,2026-02-22,CLI-011,Fernando Quispe Mamani,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,4,290.00,1160.00,Tarjeta Crédito,Completada
+TX-2025091,2026-05-04,CLI-001,Carlos Mendoza Quispe,SUC-03,Lima Sur,PRD-005,Impresora Multifuncional Epson L3250,Oficina,4,780.00,3120.00,Yape / Plin,Pendiente
+TX-2025092,2026-07-14,CLI-020,Natalia Ponce Aguilar,SUC-02,Lima Norte,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Transferencia,Completada
+TX-2025093,2026-05-13,CLI-001,Carlos Mendoza Quispe,SUC-04,Huacho,PRD-006,Silla Ergonómica Ejecutiva,Oficina,4,490.00,1960.00,Tarjeta Débito,Completada
+TX-2025095,2026-11-10,CLI-001,Carlos Mendoza Quispe,SUC-01,Lima Centro,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Tarjeta Débito,Completada
+TX-2025096,2025-07-06,CLI-002,Lucía Fernández Rojas,SUC-03,Lima Sur,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,3,310.00,930.00,Tarjeta Débito,Completada
+TX-2025097,2025-12-01,CLI-011,Fernando Quispe Mamani,SUC-04,Huacho,PRD-005,Impresora Multifuncional Epson L3250,Oficina,4,780.00,3120.00,Transferencia,Completada
+TX-2025098,2026-04-27,CLI-001,Carlos Mendoza Quispe,SUC-06,Trujillo,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,1,135.00,135.00,Transferencia,Completada
+TX-2025099,2026-10-28,CLI-003,Jorge Luis Paredes Vega,SUC-06,Trujillo,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,1,2450.00,2450.00,Tarjeta Débito,Completada
+TX-2025100,2025-01-21,CLI-020,Natalia Ponce Aguilar,SUC-02,Lima Norte,PRD-004,Teclado Mecánico Redragon,Accesorios,2,165.00,330.00,Yape / Plin,Completada
+TX-2025101,2026-08-01,CLI-007,Diego Alejandro Flores Díaz,SUC-04,Huacho,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,3,195.00,585.00,Transferencia,Completada
+TX-2025102,2026-09-13,CLI-020,Natalia Ponce Aguilar,SUC-06,Trujillo,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,1,195.00,195.00,Tarjeta Débito,Completada
+TX-2025103,2025-04-21,CLI-019,Luis Ángel Soto Cabrera,SUC-01,Lima Centro,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,3,38.00,114.00,Efectivo,Completada
+TX-2025104,2026-02-11,CLI-007,Diego Alejandro Flores Díaz,SUC-01,Lima Centro,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Tarjeta Crédito,Completada
+TX-2025105,2026-12-02,CLI-020,Natalia Ponce Aguilar,SUC-01,Lima Centro,PRD-013,Webcam Full HD 1080p,Accesorios,1,140.00,140.00,Transferencia,Pendiente
+TX-2025106,2026-03-15,CLI-012,Gabriela Sánchez Cruz,SUC-01,Lima Centro,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Tarjeta Crédito,Completada
+TX-2025107,2026-05-17,CLI-004,María Elena Torres Chávez,SUC-04,Huacho,PRD-006,Silla Ergonómica Ejecutiva,Oficina,4,490.00,1960.00,Tarjeta Débito,Completada
+TX-2025108,2025-06-30,CLI-017,Renato Chávez Delgado,SUC-06,Trujillo,PRD-005,Impresora Multifuncional Epson L3250,Oficina,4,780.00,3120.00,Yape / Plin,Completada
+TX-2025109,2026-08-30,CLI-009,Ricardo Ramírez León,SUC-03,Lima Sur,PRD-014,Escritorio Melamina 120cm,Oficina,2,380.00,760.00,Tarjeta Crédito,Completada
+TX-2025110,2026-04-07,CLI-008,Sofía Navarro Morales,SUC-04,Huacho,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,4,240.00,960.00,Transferencia,Completada
+TX-2025111,2026-05-22,CLI-011,Fernando Quispe Mamani,SUC-02,Lima Norte,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Transferencia,Completada
+TX-2025112,2025-12-15,CLI-009,Ricardo Ramírez León,SUC-05,Arequipa,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,3,195.00,585.00,Efectivo,Completada
+TX-2025113,2026-06-14,CLI-007,Diego Alejandro Flores Díaz,SUC-01,Lima Centro,PRD-004,Teclado Mecánico Redragon,Accesorios,4,165.00,660.00,Yape / Plin,Pendiente
+TX-2025114,2025-09-04,CLI-016,Daniela Ortiz Peña,SUC-06,Trujillo,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,4,195.00,780.00,Yape / Plin,Completada
+TX-2025115,2025-04-06,CLI-010,Camila Herrera Vargas,SUC-02,Lima Norte,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,2,310.00,620.00,Transferencia,Pendiente
+TX-2025116,2026-01-13,CLI-016,Daniela Ortiz Peña,SUC-05,Arequipa,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Yape / Plin,Pendiente
+TX-2025117,2025-12-05,CLI-012,Gabriela Sánchez Cruz,SUC-06,Trujillo,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,3,290.00,870.00,Transferencia,Completada
+TX-2025118,2025-08-25,CLI-004,María Elena Torres Chávez,SUC-06,Trujillo,PRD-004,Teclado Mecánico Redragon,Accesorios,3,165.00,495.00,Tarjeta Crédito,Pendiente
+TX-2025119,2026-12-08,CLI-006,Valeria Gutiérrez Salazar,SUC-02,Lima Norte,PRD-004,Teclado Mecánico Redragon,Accesorios,4,165.00,660.00,Transferencia,Pendiente
+TX-2025120,2026-06-22,CLI-020,Natalia Ponce Aguilar,SUC-03,Lima Sur,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,2,620.00,1240.00,Transferencia,Completada
+TX-2025121,2026-01-05,CLI-006,Valeria Gutiérrez Salazar,SUC-03,Lima Sur,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,2,2450.00,4900.00,Transferencia,Completada
+TX-2025122,2025-02-25,CLI-018,Alejandra Reyes Mendoza,SUC-03,Lima Sur,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,2,195.00,390.00,Yape / Plin,Completada
+TX-2025124,2025-07-08,CLI-002,Lucía Fernández Rojas,SUC-03,Lima Sur,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Tarjeta Crédito,Completada
+TX-2025125,2026-02-15,CLI-016,Daniela Ortiz Peña,SUC-01,Lima Centro,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Tarjeta Débito,Completada
+TX-2025127,2026-09-13,CLI-020,Natalia Ponce Aguilar,SUC-05,Arequipa,PRD-004,Teclado Mecánico Redragon,Accesorios,4,165.00,660.00,Yape / Plin,Completada
+TX-2025128,2025-11-01,CLI-019,Luis Ángel Soto Cabrera,SUC-04,Huacho,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Efectivo,Completada
+TX-2025129,2025-08-01,CLI-007,Diego Alejandro Flores Díaz,SUC-03,Lima Sur,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,1,110.00,110.00,Tarjeta Débito,Completada
+TX-2025130,2025-06-27,CLI-018,Alejandra Reyes Mendoza,SUC-01,Lima Centro,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,1,55.00,55.00,Yape / Plin,Completada
+TX-2025131,2026-12-07,CLI-020,Natalia Ponce Aguilar,SUC-04,Huacho,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Tarjeta Débito,Completada
+TX-2025132,2025-10-17,CLI-015,Mateo Silva Romero,SUC-01,Lima Centro,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,2,110.00,220.00,Transferencia,Pendiente
+TX-2025134,2025-05-26,CLI-003,Jorge Luis Paredes Vega,SUC-01,Lima Centro,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,3,55.00,165.00,Efectivo,Pendiente
+TX-2025135,2025-10-23,CLI-015,Mateo Silva Romero,SUC-01,Lima Centro,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,3,290.00,870.00,Yape / Plin,Completada
+TX-2025136,2026-05-28,CLI-018,Alejandra Reyes Mendoza,SUC-04,Huacho,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,1,290.00,290.00,Efectivo,Completada
+TX-2025137,2026-03-19,CLI-011,Fernando Quispe Mamani,SUC-05,Arequipa,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Tarjeta Crédito,Completada
+TX-2025138,2026-11-22,CLI-019,Luis Ángel Soto Cabrera,SUC-05,Arequipa,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,3,2450.00,7350.00,Efectivo,Completada
+TX-2025139,2025-06-29,CLI-016,Daniela Ortiz Peña,SUC-05,Arequipa,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Transferencia,Completada
+TX-2025140,2026-08-23,CLI-014,Paula Castro Espinoza,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Tarjeta Crédito,Completada
+TX-2025141,2025-12-23,CLI-014,Paula Castro Espinoza,SUC-03,Lima Sur,PRD-006,Silla Ergonómica Ejecutiva,Oficina,1,490.00,490.00,Tarjeta Débito,Completada
+TX-2025142,2026-02-26,CLI-016,Daniela Ortiz Peña,SUC-03,Lima Sur,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Efectivo,Completada
+TX-2025143,2026-04-11,CLI-003,Jorge Luis Paredes Vega,SUC-03,Lima Sur,PRD-005,Impresora Multifuncional Epson L3250,Oficina,3,780.00,2340.00,Tarjeta Crédito,Completada
+TX-2025144,2026-06-11,CLI-001,Carlos Mendoza Quispe,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Yape / Plin,Completada
+TX-2025145,2025-07-12,CLI-017,Renato Chávez Delgado,SUC-03,Lima Sur,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,4,240.00,960.00,Yape / Plin,Completada
+TX-2025146,2025-07-28,CLI-009,Ricardo Ramírez León,SUC-05,Arequipa,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,3,55.00,165.00,Yape / Plin,Completada
+TX-2025147,2025-05-05,CLI-001,Carlos Mendoza Quispe,SUC-06,Trujillo,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Tarjeta Débito,Completada
+TX-2025148,2026-07-19,CLI-001,Carlos Mendoza Quispe,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,1,310.00,310.00,Tarjeta Débito,Completada
+TX-2025149,2026-04-18,CLI-004,María Elena Torres Chávez,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,2,380.00,760.00,Yape / Plin,Completada
+TX-2025150,2026-06-06,CLI-009,Ricardo Ramírez León,SUC-04,Huacho,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Yape / Plin,Completada
+TX-2025151,2026-04-13,CLI-018,Alejandra Reyes Mendoza,SUC-02,Lima Norte,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,2,310.00,620.00,Efectivo,Pendiente
+TX-2025152,2025-05-20,CLI-003,Jorge Luis Paredes Vega,SUC-03,Lima Sur,PRD-013,Webcam Full HD 1080p,Accesorios,4,140.00,560.00,Transferencia,Pendiente
+TX-2025153,2025-10-01,CLI-001,Carlos Mendoza Quispe,SUC-03,Lima Sur,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,3,195.00,585.00,Efectivo,Pendiente
+TX-2025154,2026-11-07,CLI-016,Daniela Ortiz Peña,SUC-02,Lima Norte,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,4,290.00,1160.00,Transferencia,Completada
+TX-2025155,2026-07-20,CLI-018,Alejandra Reyes Mendoza,SUC-04,Huacho,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,3,290.00,870.00,Tarjeta Débito,Completada
+TX-2025156,2026-08-09,CLI-013,Sebastián López Medina,SUC-02,Lima Norte,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Tarjeta Crédito,Completada
+TX-2025157,2026-04-30,CLI-013,Sebastián López Medina,SUC-04,Huacho,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,2,110.00,220.00,Yape / Plin,Completada
+TX-2025158,2025-05-10,CLI-017,Renato Chávez Delgado,SUC-05,Arequipa,PRD-006,Silla Ergonómica Ejecutiva,Oficina,1,490.00,490.00,Yape / Plin,Completada
+TX-2025160,2025-03-18,CLI-016,Daniela Ortiz Peña,SUC-03,Lima Sur,PRD-006,Silla Ergonómica Ejecutiva,Oficina,4,490.00,1960.00,Tarjeta Crédito,Completada
+TX-2025161,2026-11-22,CLI-018,Alejandra Reyes Mendoza,SUC-04,Huacho,PRD-006,Silla Ergonómica Ejecutiva,Oficina,4,490.00,1960.00,Efectivo,Completada
+TX-2025162,2026-09-25,CLI-003,Jorge Luis Paredes Vega,SUC-02,Lima Norte,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,3,110.00,330.00,Tarjeta Débito,Completada
+TX-2025163,2026-03-21,CLI-004,María Elena Torres Chávez,SUC-06,Trujillo,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,1,195.00,195.00,Yape / Plin,Completada
+TX-2025164,2026-12-12,CLI-010,Camila Herrera Vargas,SUC-01,Lima Centro,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,3,2450.00,7350.00,Tarjeta Crédito,Completada
+TX-2025165,2026-01-03,CLI-012,Gabriela Sánchez Cruz,SUC-04,Huacho,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,2,55.00,110.00,Efectivo,Completada
+TX-2025166,2026-08-03,CLI-006,Valeria Gutiérrez Salazar,SUC-02,Lima Norte,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,1,55.00,55.00,Efectivo,Completada
+TX-2025167,2026-09-27,CLI-008,Sofía Navarro Morales,SUC-04,Huacho,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,2,38.00,76.00,Tarjeta Débito,Completada
+TX-2025168,2026-10-16,CLI-009,Ricardo Ramírez León,SUC-04,Huacho,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Yape / Plin,Completada
+TX-2025169,2026-11-25,CLI-018,Alejandra Reyes Mendoza,SUC-02,Lima Norte,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,4,620.00,2480.00,Transferencia,Pendiente
+TX-2025170,2025-11-03,CLI-014,Paula Castro Espinoza,SUC-06,Trujillo,PRD-005,Impresora Multifuncional Epson L3250,Oficina,4,780.00,3120.00,Transferencia,Completada
+TX-2025171,2026-01-29,CLI-016,Daniela Ortiz Peña,SUC-01,Lima Centro,PRD-004,Teclado Mecánico Redragon,Accesorios,4,165.00,660.00,Efectivo,Completada
+TX-2025172,2026-08-12,CLI-010,Camila Herrera Vargas,SUC-06,Trujillo,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Yape / Plin,Completada
+TX-2025173,2025-01-09,CLI-019,Luis Ángel Soto Cabrera,SUC-06,Trujillo,PRD-013,Webcam Full HD 1080p,Accesorios,1,140.00,140.00,Efectivo,Completada
+TX-2025174,2025-10-21,CLI-008,Sofía Navarro Morales,SUC-05,Arequipa,PRD-013,Webcam Full HD 1080p,Accesorios,3,140.00,420.00,Tarjeta Débito,Completada
+TX-2025175,2026-09-28,CLI-009,Ricardo Ramírez León,SUC-06,Trujillo,PRD-013,Webcam Full HD 1080p,Accesorios,2,140.00,280.00,Tarjeta Crédito,Completada
+TX-2025176,2025-11-13,CLI-015,Mateo Silva Romero,SUC-01,Lima Centro,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,3,240.00,720.00,Tarjeta Débito,Completada
+TX-2025177,2025-10-30,CLI-011,Fernando Quispe Mamani,SUC-06,Trujillo,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,2,310.00,620.00,Tarjeta Débito,Completada
+TX-2025179,2026-05-09,CLI-010,Camila Herrera Vargas,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,3,380.00,1140.00,Tarjeta Crédito,Completada
+TX-2025180,2025-03-19,CLI-005,Andrés Castillo Huamán,SUC-02,Lima Norte,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Efectivo,Completada
+TX-2025181,2025-04-03,CLI-013,Sebastián López Medina,SUC-01,Lima Centro,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Yape / Plin,Completada
+TX-2025182,2026-11-20,CLI-009,Ricardo Ramírez León,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,3,310.00,930.00,Tarjeta Crédito,Completada
+TX-2025183,2026-04-28,CLI-001,Carlos Mendoza Quispe,SUC-05,Arequipa,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,3,38.00,114.00,Efectivo,Completada
+TX-2025184,2026-10-26,CLI-003,Jorge Luis Paredes Vega,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Transferencia,Completada
+TX-2025185,2025-04-30,CLI-005,Andrés Castillo Huamán,SUC-01,Lima Centro,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,3,2450.00,7350.00,Yape / Plin,Completada
+TX-2025186,2025-04-10,CLI-008,Sofía Navarro Morales,SUC-05,Arequipa,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Yape / Plin,Completada
+TX-2025187,2026-11-18,CLI-018,Alejandra Reyes Mendoza,SUC-04,Huacho,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Yape / Plin,Completada
+TX-2025188,2026-05-17,CLI-020,Natalia Ponce Aguilar,SUC-04,Huacho,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Transferencia,Completada
+TX-2025189,2026-03-31,CLI-015,Mateo Silva Romero,SUC-02,Lima Norte,PRD-014,Escritorio Melamina 120cm,Oficina,3,380.00,1140.00,Tarjeta Crédito,Completada
+TX-2025190,2026-07-12,CLI-012,Gabriela Sánchez Cruz,SUC-01,Lima Centro,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,3,310.00,930.00,Tarjeta Débito,Completada
+TX-2025192,2025-09-07,CLI-005,Andrés Castillo Huamán,SUC-05,Arequipa,PRD-004,Teclado Mecánico Redragon,Accesorios,1,165.00,165.00,Efectivo,Completada
+TX-2025193,2026-08-24,CLI-007,Diego Alejandro Flores Díaz,SUC-02,Lima Norte,PRD-006,Silla Ergonómica Ejecutiva,Oficina,2,490.00,980.00,Efectivo,Completada
+TX-2025194,2025-10-11,CLI-005,Andrés Castillo Huamán,SUC-02,Lima Norte,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Tarjeta Débito,Completada
+TX-2025195,2026-11-08,CLI-001,Carlos Mendoza Quispe,SUC-02,Lima Norte,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,3,2450.00,7350.00,Tarjeta Débito,Pendiente
+TX-2025196,2025-11-28,CLI-001,Carlos Mendoza Quispe,SUC-02,Lima Norte,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Tarjeta Débito,Completada
+TX-2025197,2026-06-23,CLI-004,María Elena Torres Chávez,SUC-06,Trujillo,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,4,620.00,2480.00,Yape / Plin,Completada
+TX-2025198,2026-06-10,CLI-019,Luis Ángel Soto Cabrera,SUC-01,Lima Centro,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Efectivo,Completada
+TX-2025199,2026-11-06,CLI-017,Renato Chávez Delgado,SUC-03,Lima Sur,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,1,290.00,290.00,Tarjeta Crédito,Completada
+TX-2025200,2026-02-16,CLI-014,Paula Castro Espinoza,SUC-06,Trujillo,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,4,620.00,2480.00,Yape / Plin,Completada
+TX-2025201,2025-03-24,CLI-011,Fernando Quispe Mamani,SUC-05,Arequipa,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,1,55.00,55.00,Tarjeta Débito,Completada
+TX-2025202,2026-10-02,CLI-019,Luis Ángel Soto Cabrera,SUC-05,Arequipa,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,3,195.00,585.00,Yape / Plin,Pendiente
+TX-2025203,2026-06-28,CLI-010,Camila Herrera Vargas,SUC-04,Huacho,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,4,135.00,540.00,Tarjeta Crédito,Completada
+TX-2025204,2026-11-02,CLI-018,Alejandra Reyes Mendoza,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,2,380.00,760.00,Yape / Plin,Completada
+TX-2025205,2025-08-22,CLI-014,Paula Castro Espinoza,SUC-03,Lima Sur,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Yape / Plin,Completada
+TX-2025206,2025-04-08,CLI-011,Fernando Quispe Mamani,SUC-04,Huacho,PRD-006,Silla Ergonómica Ejecutiva,Oficina,3,490.00,1470.00,Transferencia,Completada
+TX-2025207,2026-12-05,CLI-016,Daniela Ortiz Peña,SUC-01,Lima Centro,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,1,620.00,620.00,Tarjeta Crédito,Completada
+TX-2025208,2025-04-09,CLI-012,Gabriela Sánchez Cruz,SUC-02,Lima Norte,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,1,135.00,135.00,Efectivo,Pendiente
+TX-2025209,2026-07-30,CLI-011,Fernando Quispe Mamani,SUC-06,Trujillo,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,4,620.00,2480.00,Transferencia,Completada
+TX-2025210,2025-02-22,CLI-010,Camila Herrera Vargas,SUC-05,Arequipa,PRD-005,Impresora Multifuncional Epson L3250,Oficina,3,780.00,2340.00,Tarjeta Crédito,Pendiente
+TX-2025211,2026-06-04,CLI-007,Diego Alejandro Flores Díaz,SUC-02,Lima Norte,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Tarjeta Débito,Completada
+TX-2025212,2025-12-25,CLI-018,Alejandra Reyes Mendoza,SUC-03,Lima Sur,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,3,620.00,1860.00,Efectivo,Completada
+TX-2025213,2026-03-16,CLI-018,Alejandra Reyes Mendoza,SUC-05,Arequipa,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Efectivo,Completada
+TX-2025214,2025-01-30,CLI-006,Valeria Gutiérrez Salazar,SUC-03,Lima Sur,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,3,195.00,585.00,Transferencia,Completada
+TX-2025215,2025-01-07,CLI-006,Valeria Gutiérrez Salazar,SUC-02,Lima Norte,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,4,240.00,960.00,Tarjeta Crédito,Completada
+TX-2025216,2026-10-11,CLI-001,Carlos Mendoza Quispe,SUC-01,Lima Centro,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,2,195.00,390.00,Yape / Plin,Completada
+TX-2025217,2026-04-10,CLI-011,Fernando Quispe Mamani,SUC-02,Lima Norte,PRD-006,Silla Ergonómica Ejecutiva,Oficina,3,490.00,1470.00,Transferencia,Pendiente
+TX-2025218,2026-09-03,CLI-003,Jorge Luis Paredes Vega,SUC-01,Lima Centro,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,2,55.00,110.00,Efectivo,Completada
+TX-2025219,2026-11-22,CLI-003,Jorge Luis Paredes Vega,SUC-03,Lima Sur,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,4,290.00,1160.00,Yape / Plin,Pendiente
+TX-2025220,2026-03-29,CLI-014,Paula Castro Espinoza,SUC-03,Lima Sur,PRD-004,Teclado Mecánico Redragon,Accesorios,1,165.00,165.00,Transferencia,Completada
+TX-2025221,2025-04-24,CLI-010,Camila Herrera Vargas,SUC-06,Trujillo,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Efectivo,Completada
+TX-2025222,2025-02-16,CLI-008,Sofía Navarro Morales,SUC-04,Huacho,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Tarjeta Crédito,Completada
+TX-2025225,2026-01-25,CLI-018,Alejandra Reyes Mendoza,SUC-06,Trujillo,PRD-004,Teclado Mecánico Redragon,Accesorios,3,165.00,495.00,Tarjeta Crédito,Completada
+TX-2025226,2025-02-13,CLI-014,Paula Castro Espinoza,SUC-01,Lima Centro,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,1,290.00,290.00,Transferencia,Pendiente
+TX-2025227,2026-03-16,CLI-019,Luis Ángel Soto Cabrera,SUC-04,Huacho,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,4,195.00,780.00,Transferencia,Completada
+TX-2025228,2026-02-19,CLI-001,Carlos Mendoza Quispe,SUC-03,Lima Sur,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Transferencia,Completada
+TX-2025229,2026-03-24,CLI-004,María Elena Torres Chávez,SUC-02,Lima Norte,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,4,310.00,1240.00,Efectivo,Completada
+TX-2025230,2026-02-10,CLI-010,Camila Herrera Vargas,SUC-06,Trujillo,PRD-006,Silla Ergonómica Ejecutiva,Oficina,2,490.00,980.00,Transferencia,Completada
+TX-2025231,2025-03-20,CLI-017,Renato Chávez Delgado,SUC-06,Trujillo,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,2,620.00,1240.00,Transferencia,Completada
+TX-2025232,2026-10-23,CLI-005,Andrés Castillo Huamán,SUC-02,Lima Norte,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,2,620.00,1240.00,Transferencia,Completada
+TX-2025234,2026-04-21,CLI-019,Luis Ángel Soto Cabrera,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,3,290.00,870.00,Transferencia,Completada
+TX-2025235,2026-03-27,CLI-003,Jorge Luis Paredes Vega,SUC-04,Huacho,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,3,290.00,870.00,Transferencia,Pendiente
+TX-2025236,2025-02-27,CLI-012,Gabriela Sánchez Cruz,SUC-05,Arequipa,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,3,620.00,1860.00,Yape / Plin,Completada
+TX-2025237,2025-02-08,CLI-002,Lucía Fernández Rojas,SUC-03,Lima Sur,PRD-014,Escritorio Melamina 120cm,Oficina,3,380.00,1140.00,Tarjeta Crédito,Completada
+TX-2025238,2026-09-22,CLI-020,Natalia Ponce Aguilar,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,4,310.00,1240.00,Efectivo,Pendiente
+TX-2025239,2025-02-12,CLI-015,Mateo Silva Romero,SUC-05,Arequipa,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,2,110.00,220.00,Transferencia,Pendiente
+TX-2025241,2025-03-28,CLI-017,Renato Chávez Delgado,SUC-06,Trujillo,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,1,55.00,55.00,Tarjeta Débito,Completada
+TX-2025242,2026-03-26,CLI-017,Renato Chávez Delgado,SUC-05,Arequipa,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Transferencia,Completada
+TX-2025243,2025-10-17,CLI-013,Sebastián López Medina,SUC-04,Huacho,PRD-013,Webcam Full HD 1080p,Accesorios,3,140.00,420.00,Efectivo,Completada
+TX-2025244,2026-10-09,CLI-011,Fernando Quispe Mamani,SUC-01,Lima Centro,PRD-006,Silla Ergonómica Ejecutiva,Oficina,1,490.00,490.00,Efectivo,Completada
+TX-2025245,2025-10-18,CLI-009,Ricardo Ramírez León,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,2,380.00,760.00,Transferencia,Completada
+TX-2025246,2026-08-20,CLI-005,Andrés Castillo Huamán,SUC-03,Lima Sur,PRD-005,Impresora Multifuncional Epson L3250,Oficina,4,780.00,3120.00,Tarjeta Débito,Pendiente
+TX-2025247,2025-03-28,CLI-010,Camila Herrera Vargas,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,3,310.00,930.00,Tarjeta Débito,Pendiente
+TX-2025248,2025-04-06,CLI-014,Paula Castro Espinoza,SUC-05,Arequipa,PRD-006,Silla Ergonómica Ejecutiva,Oficina,1,490.00,490.00,Transferencia,Completada
+TX-2025249,2025-07-04,CLI-007,Diego Alejandro Flores Díaz,SUC-03,Lima Sur,PRD-013,Webcam Full HD 1080p,Accesorios,4,140.00,560.00,Tarjeta Débito,Completada
+TX-2025250,2025-05-21,CLI-005,Andrés Castillo Huamán,SUC-01,Lima Centro,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Efectivo,Pendiente
+TX-2025251,2026-06-24,CLI-002,Lucía Fernández Rojas,SUC-06,Trujillo,PRD-006,Silla Ergonómica Ejecutiva,Oficina,2,490.00,980.00,Efectivo,Completada
+TX-2025252,2025-06-07,CLI-006,Valeria Gutiérrez Salazar,SUC-02,Lima Norte,PRD-014,Escritorio Melamina 120cm,Oficina,2,380.00,760.00,Yape / Plin,Completada
+TX-2025253,2026-02-25,CLI-012,Gabriela Sánchez Cruz,SUC-06,Trujillo,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,2,195.00,390.00,Yape / Plin,Pendiente
+TX-2025254,2025-10-19,CLI-015,Mateo Silva Romero,SUC-02,Lima Norte,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,2,135.00,270.00,Transferencia,Completada
+TX-2025256,2026-01-27,CLI-017,Renato Chávez Delgado,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,2,310.00,620.00,Tarjeta Débito,Pendiente
+TX-2025257,2025-05-22,CLI-009,Ricardo Ramírez León,SUC-01,Lima Centro,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Transferencia,Pendiente
+TX-2025258,2025-04-16,CLI-017,Renato Chávez Delgado,SUC-01,Lima Centro,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Tarjeta Débito,Completada
+TX-2025259,2026-04-06,CLI-017,Renato Chávez Delgado,SUC-02,Lima Norte,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Tarjeta Crédito,Completada
+TX-2025260,2026-04-07,CLI-012,Gabriela Sánchez Cruz,SUC-01,Lima Centro,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,1,310.00,310.00,Yape / Plin,Pendiente
+TX-2025261,2026-01-18,CLI-008,Sofía Navarro Morales,SUC-04,Huacho,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,3,620.00,1860.00,Tarjeta Débito,Completada
+TX-2025262,2025-11-23,CLI-004,María Elena Torres Chávez,SUC-06,Trujillo,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,3,110.00,330.00,Tarjeta Débito,Completada
+TX-2025263,2025-02-09,CLI-010,Camila Herrera Vargas,SUC-04,Huacho,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,2,195.00,390.00,Yape / Plin,Completada
+TX-2025264,2026-09-23,CLI-001,Carlos Mendoza Quispe,SUC-01,Lima Centro,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,3,2450.00,7350.00,Tarjeta Débito,Completada
+TX-2025266,2025-11-05,CLI-004,María Elena Torres Chávez,SUC-01,Lima Centro,PRD-004,Teclado Mecánico Redragon,Accesorios,4,165.00,660.00,Efectivo,Completada
+TX-2025267,2025-03-06,CLI-004,María Elena Torres Chávez,SUC-04,Huacho,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Efectivo,Pendiente
+TX-2025269,2025-09-04,CLI-019,Luis Ángel Soto Cabrera,SUC-04,Huacho,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,1,55.00,55.00,Efectivo,Completada
+TX-2025270,2025-03-11,CLI-017,Renato Chávez Delgado,SUC-05,Arequipa,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,1,135.00,135.00,Yape / Plin,Completada
+TX-2025271,2025-02-14,CLI-013,Sebastián López Medina,SUC-03,Lima Sur,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Transferencia,Completada
+TX-2025272,2025-12-20,CLI-008,Sofía Navarro Morales,SUC-06,Trujillo,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,1,110.00,110.00,Efectivo,Completada
+TX-2025273,2025-05-17,CLI-002,Lucía Fernández Rojas,SUC-03,Lima Sur,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Tarjeta Débito,Completada
+TX-2025274,2026-12-14,CLI-016,Daniela Ortiz Peña,SUC-06,Trujillo,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,2,55.00,110.00,Tarjeta Crédito,Completada
+TX-2025275,2025-02-07,CLI-010,Camila Herrera Vargas,SUC-02,Lima Norte,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,2,2450.00,4900.00,Tarjeta Crédito,Completada
+TX-2025276,2025-11-14,CLI-017,Renato Chávez Delgado,SUC-04,Huacho,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Transferencia,Completada
+TX-2025277,2026-10-25,CLI-007,Diego Alejandro Flores Díaz,SUC-03,Lima Sur,PRD-006,Silla Ergonómica Ejecutiva,Oficina,1,490.00,490.00,Transferencia,Completada
+TX-2025278,2025-05-08,CLI-012,Gabriela Sánchez Cruz,SUC-04,Huacho,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,4,38.00,152.00,Yape / Plin,Completada
+TX-2025279,2025-12-14,CLI-006,Valeria Gutiérrez Salazar,SUC-04,Huacho,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,4,195.00,780.00,Transferencia,Pendiente
+TX-2025280,2025-10-01,CLI-003,Jorge Luis Paredes Vega,SUC-06,Trujillo,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,1,310.00,310.00,Yape / Plin,Pendiente
+TX-2025281,2025-07-04,CLI-018,Alejandra Reyes Mendoza,SUC-03,Lima Sur,PRD-006,Silla Ergonómica Ejecutiva,Oficina,1,490.00,490.00,Tarjeta Crédito,Completada
+TX-2025282,2026-11-08,CLI-010,Camila Herrera Vargas,SUC-03,Lima Sur,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,4,290.00,1160.00,Tarjeta Débito,Completada
+TX-2025283,2025-12-26,CLI-015,Mateo Silva Romero,SUC-01,Lima Centro,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,3,195.00,585.00,Efectivo,Completada
+TX-2025284,2025-10-09,CLI-002,Lucía Fernández Rojas,SUC-01,Lima Centro,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Transferencia,Pendiente
+TX-2025285,2026-11-27,CLI-006,Valeria Gutiérrez Salazar,SUC-01,Lima Centro,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Tarjeta Crédito,Completada
+TX-2025286,2025-03-10,CLI-008,Sofía Navarro Morales,SUC-06,Trujillo,PRD-006,Silla Ergonómica Ejecutiva,Oficina,3,490.00,1470.00,Yape / Plin,Pendiente
+TX-2025287,2025-02-03,CLI-020,Natalia Ponce Aguilar,SUC-02,Lima Norte,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Transferencia,Completada
+TX-2025288,2026-03-31,CLI-003,Jorge Luis Paredes Vega,SUC-05,Arequipa,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,3,55.00,165.00,Yape / Plin,Completada
+TX-2025289,2026-10-28,CLI-009,Ricardo Ramírez León,SUC-02,Lima Norte,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,1,620.00,620.00,Tarjeta Débito,Completada
+TX-2025290,2026-06-15,CLI-013,Sebastián López Medina,SUC-05,Arequipa,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,3,620.00,1860.00,Transferencia,Completada
+TX-2025291,2025-08-08,CLI-020,Natalia Ponce Aguilar,SUC-03,Lima Sur,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,4,195.00,780.00,Tarjeta Débito,Completada
+TX-2025292,2025-05-19,CLI-003,Jorge Luis Paredes Vega,SUC-04,Huacho,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Tarjeta Crédito,Completada
+TX-2025293,2026-11-15,CLI-012,Gabriela Sánchez Cruz,SUC-06,Trujillo,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,3,620.00,1860.00,Transferencia,Completada
+TX-2025294,2026-10-16,CLI-006,Valeria Gutiérrez Salazar,SUC-03,Lima Sur,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,2,135.00,270.00,Tarjeta Crédito,Completada
+TX-2025295,2025-05-23,CLI-008,Sofía Navarro Morales,SUC-04,Huacho,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,3,2450.00,7350.00,Efectivo,Pendiente
+TX-2025296,2026-01-13,CLI-015,Mateo Silva Romero,SUC-05,Arequipa,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,1,55.00,55.00,Tarjeta Crédito,Completada
+TX-2025297,2026-02-12,CLI-016,Daniela Ortiz Peña,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,4,310.00,1240.00,Efectivo,Completada
+TX-2025298,2025-05-09,CLI-011,Fernando Quispe Mamani,SUC-06,Trujillo,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,4,620.00,2480.00,Yape / Plin,Pendiente
+TX-2025299,2025-12-19,CLI-005,Andrés Castillo Huamán,SUC-05,Arequipa,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,2,110.00,220.00,Tarjeta Débito,Completada
+TX-2025300,2026-05-30,CLI-002,Lucía Fernández Rojas,SUC-01,Lima Centro,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,2,135.00,270.00,Transferencia,Completada
+TX-2025301,2025-06-15,CLI-011,Fernando Quispe Mamani,SUC-06,Trujillo,PRD-004,Teclado Mecánico Redragon,Accesorios,3,165.00,495.00,Efectivo,Completada
+TX-2025302,2025-03-22,CLI-009,Ricardo Ramírez León,SUC-02,Lima Norte,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,3,110.00,330.00,Tarjeta Débito,Completada
+TX-2025303,2026-09-22,CLI-018,Alejandra Reyes Mendoza,SUC-01,Lima Centro,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,2,135.00,270.00,Efectivo,Pendiente
+TX-2025304,2025-06-07,CLI-006,Valeria Gutiérrez Salazar,SUC-06,Trujillo,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,3,240.00,720.00,Efectivo,Completada
+TX-2025305,2025-01-30,CLI-003,Jorge Luis Paredes Vega,SUC-01,Lima Centro,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,3,110.00,330.00,Tarjeta Débito,Pendiente
+TX-2025307,2026-10-20,CLI-010,Camila Herrera Vargas,SUC-04,Huacho,PRD-004,Teclado Mecánico Redragon,Accesorios,4,165.00,660.00,Transferencia,Completada
+TX-2025308,2025-03-16,CLI-002,Lucía Fernández Rojas,SUC-02,Lima Norte,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,4,290.00,1160.00,Yape / Plin,Completada
+TX-2025309,2025-07-28,CLI-011,Fernando Quispe Mamani,SUC-05,Arequipa,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,3,55.00,165.00,Transferencia,Completada
+TX-2025310,2026-02-13,CLI-005,Andrés Castillo Huamán,SUC-03,Lima Sur,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,1,135.00,135.00,Transferencia,Completada
+TX-2025311,2026-04-23,CLI-004,María Elena Torres Chávez,SUC-03,Lima Sur,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Tarjeta Débito,Completada
+TX-2025313,2025-12-02,CLI-019,Luis Ángel Soto Cabrera,SUC-06,Trujillo,PRD-006,Silla Ergonómica Ejecutiva,Oficina,2,490.00,980.00,Tarjeta Débito,Completada
+TX-2025315,2025-04-03,CLI-013,Sebastián López Medina,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Tarjeta Débito,Pendiente
+TX-2025316,2025-12-28,CLI-002,Lucía Fernández Rojas,SUC-01,Lima Centro,PRD-005,Impresora Multifuncional Epson L3250,Oficina,4,780.00,3120.00,Efectivo,Completada
+TX-2025317,2025-10-20,CLI-018,Alejandra Reyes Mendoza,SUC-01,Lima Centro,PRD-014,Escritorio Melamina 120cm,Oficina,1,380.00,380.00,Yape / Plin,Completada
+TX-2025318,2025-09-28,CLI-012,Gabriela Sánchez Cruz,SUC-04,Huacho,PRD-006,Silla Ergonómica Ejecutiva,Oficina,1,490.00,490.00,Yape / Plin,Completada
+TX-2025319,2026-08-07,CLI-018,Alejandra Reyes Mendoza,SUC-02,Lima Norte,PRD-006,Silla Ergonómica Ejecutiva,Oficina,3,490.00,1470.00,Tarjeta Crédito,Completada
+TX-2025320,2026-06-01,CLI-015,Mateo Silva Romero,SUC-05,Arequipa,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Tarjeta Débito,Completada
+TX-2025321,2026-02-08,CLI-012,Gabriela Sánchez Cruz,SUC-03,Lima Sur,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Tarjeta Débito,Completada
+TX-2025322,2026-09-09,CLI-017,Renato Chávez Delgado,SUC-04,Huacho,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,1,135.00,135.00,Tarjeta Crédito,Completada
+TX-2025323,2025-05-21,CLI-011,Fernando Quispe Mamani,SUC-04,Huacho,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,4,135.00,540.00,Tarjeta Débito,Pendiente
+TX-2025324,2026-06-12,CLI-005,Andrés Castillo Huamán,SUC-03,Lima Sur,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,3,38.00,114.00,Tarjeta Débito,Completada
+TX-2025326,2026-05-02,CLI-001,Carlos Mendoza Quispe,SUC-03,Lima Sur,PRD-006,Silla Ergonómica Ejecutiva,Oficina,1,490.00,490.00,Yape / Plin,Pendiente
+TX-2025327,2025-11-12,CLI-001,Carlos Mendoza Quispe,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,3,290.00,870.00,Efectivo,Pendiente
+TX-2025328,2025-08-22,CLI-002,Lucía Fernández Rojas,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Efectivo,Pendiente
+TX-2025329,2026-01-25,CLI-005,Andrés Castillo Huamán,SUC-06,Trujillo,PRD-004,Teclado Mecánico Redragon,Accesorios,1,165.00,165.00,Efectivo,Completada
+TX-2025331,2026-12-09,CLI-007,Diego Alejandro Flores Díaz,SUC-04,Huacho,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,4,135.00,540.00,Tarjeta Crédito,Completada
+TX-2025332,2026-06-16,CLI-007,Diego Alejandro Flores Díaz,SUC-05,Arequipa,PRD-006,Silla Ergonómica Ejecutiva,Oficina,4,490.00,1960.00,Efectivo,Completada
+TX-2025334,2026-11-24,CLI-009,Ricardo Ramírez León,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Tarjeta Débito,Completada
+TX-2025335,2026-07-26,CLI-010,Camila Herrera Vargas,SUC-02,Lima Norte,PRD-005,Impresora Multifuncional Epson L3250,Oficina,3,780.00,2340.00,Tarjeta Débito,Completada
+TX-2025336,2025-11-21,CLI-016,Daniela Ortiz Peña,SUC-03,Lima Sur,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Transferencia,Completada
+TX-2025338,2025-10-25,CLI-002,Lucía Fernández Rojas,SUC-03,Lima Sur,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,1,195.00,195.00,Transferencia,Completada
+TX-2025339,2026-11-03,CLI-009,Ricardo Ramírez León,SUC-06,Trujillo,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Tarjeta Débito,Pendiente
+TX-2025340,2025-10-05,CLI-018,Alejandra Reyes Mendoza,SUC-06,Trujillo,PRD-005,Impresora Multifuncional Epson L3250,Oficina,2,780.00,1560.00,Tarjeta Crédito,Pendiente
+TX-2025341,2026-08-24,CLI-008,Sofía Navarro Morales,SUC-02,Lima Norte,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,2,2450.00,4900.00,Tarjeta Débito,Completada
+TX-2025343,2025-01-06,CLI-018,Alejandra Reyes Mendoza,SUC-02,Lima Norte,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,4,310.00,1240.00,Yape / Plin,Completada
+TX-2025344,2025-10-22,CLI-011,Fernando Quispe Mamani,SUC-03,Lima Sur,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,1,110.00,110.00,Tarjeta Crédito,Pendiente
+TX-2025345,2025-08-26,CLI-018,Alejandra Reyes Mendoza,SUC-06,Trujillo,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,1,195.00,195.00,Tarjeta Débito,Completada
+TX-2025346,2025-06-30,CLI-002,Lucía Fernández Rojas,SUC-04,Huacho,PRD-013,Webcam Full HD 1080p,Accesorios,4,140.00,560.00,Tarjeta Débito,Completada
+TX-2025347,2025-02-08,CLI-001,Carlos Mendoza Quispe,SUC-03,Lima Sur,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Transferencia,Completada
+TX-2025348,2026-04-11,CLI-018,Alejandra Reyes Mendoza,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Efectivo,Completada
+TX-2025350,2025-07-10,CLI-001,Carlos Mendoza Quispe,SUC-06,Trujillo,PRD-006,Silla Ergonómica Ejecutiva,Oficina,3,490.00,1470.00,Efectivo,Completada
+TX-2025351,2025-06-29,CLI-020,Natalia Ponce Aguilar,SUC-06,Trujillo,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,4,38.00,152.00,Yape / Plin,Pendiente
+TX-2025352,2025-12-02,CLI-003,Jorge Luis Paredes Vega,SUC-04,Huacho,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,1,110.00,110.00,Tarjeta Débito,Completada
+TX-2025353,2026-05-04,CLI-011,Fernando Quispe Mamani,SUC-02,Lima Norte,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,3,2450.00,7350.00,Yape / Plin,Completada
+TX-2025354,2026-04-03,CLI-009,Ricardo Ramírez León,SUC-03,Lima Sur,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Transferencia,Completada
+TX-2025355,2026-12-11,CLI-008,Sofía Navarro Morales,SUC-01,Lima Centro,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,1,110.00,110.00,Yape / Plin,Completada
+TX-2025356,2025-06-13,CLI-013,Sebastián López Medina,SUC-06,Trujillo,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Tarjeta Crédito,Completada
+TX-2025357,2026-01-12,CLI-020,Natalia Ponce Aguilar,SUC-02,Lima Norte,PRD-004,Teclado Mecánico Redragon,Accesorios,2,165.00,330.00,Yape / Plin,Completada
+TX-2025359,2025-09-11,CLI-020,Natalia Ponce Aguilar,SUC-01,Lima Centro,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,4,135.00,540.00,Efectivo,Completada
+TX-2025361,2025-06-03,CLI-006,Valeria Gutiérrez Salazar,SUC-03,Lima Sur,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Tarjeta Crédito,Completada
+TX-2025362,2026-08-21,CLI-016,Daniela Ortiz Peña,SUC-01,Lima Centro,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,4,38.00,152.00,Tarjeta Crédito,Completada
+TX-2025366,2026-07-09,CLI-002,Lucía Fernández Rojas,SUC-01,Lima Centro,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,4,38.00,152.00,Tarjeta Crédito,Completada
+TX-2025367,2026-02-23,CLI-006,Valeria Gutiérrez Salazar,SUC-02,Lima Norte,PRD-013,Webcam Full HD 1080p,Accesorios,4,140.00,560.00,Transferencia,Completada
+TX-2025368,2026-04-05,CLI-013,Sebastián López Medina,SUC-04,Huacho,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,2,620.00,1240.00,Transferencia,Completada
+TX-2025369,2025-07-02,CLI-018,Alejandra Reyes Mendoza,SUC-04,Huacho,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,2,135.00,270.00,Tarjeta Débito,Completada
+TX-2025371,2025-08-24,CLI-008,Sofía Navarro Morales,SUC-04,Huacho,PRD-006,Silla Ergonómica Ejecutiva,Oficina,2,490.00,980.00,Transferencia,Completada
+TX-2025372,2025-04-26,CLI-002,Lucía Fernández Rojas,SUC-06,Trujillo,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,1,310.00,310.00,Tarjeta Débito,Completada
+TX-2025375,2025-02-27,CLI-005,Andrés Castillo Huamán,SUC-05,Arequipa,PRD-005,Impresora Multifuncional Epson L3250,Oficina,2,780.00,1560.00,Efectivo,Completada
+TX-2025376,2026-08-15,CLI-020,Natalia Ponce Aguilar,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,3,380.00,1140.00,Tarjeta Débito,Completada
+TX-2025377,2025-05-27,CLI-017,Renato Chávez Delgado,SUC-02,Lima Norte,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,3,310.00,930.00,Transferencia,Completada
+TX-2025378,2026-07-25,CLI-019,Luis Ángel Soto Cabrera,SUC-06,Trujillo,PRD-015,Cable Red Cat6 10m,Redes & Conectividad,2,38.00,76.00,Yape / Plin,Pendiente
+TX-2025379,2026-05-23,CLI-002,Lucía Fernández Rojas,SUC-03,Lima Sur,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Efectivo,Completada
+TX-2025381,2026-07-05,CLI-016,Daniela Ortiz Peña,SUC-02,Lima Norte,PRD-014,Escritorio Melamina 120cm,Oficina,2,380.00,760.00,Transferencia,Completada
+TX-2025382,2026-04-20,CLI-002,Lucía Fernández Rojas,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,4,310.00,1240.00,Efectivo,Pendiente
+TX-2025383,2025-05-18,CLI-013,Sebastián López Medina,SUC-02,Lima Norte,PRD-005,Impresora Multifuncional Epson L3250,Oficina,2,780.00,1560.00,Transferencia,Completada
+TX-2025385,2026-01-22,CLI-020,Natalia Ponce Aguilar,SUC-05,Arequipa,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,1,2450.00,2450.00,Tarjeta Débito,Pendiente
+TX-2025386,2026-11-19,CLI-018,Alejandra Reyes Mendoza,SUC-02,Lima Norte,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Transferencia,Completada
+TX-2025387,2025-01-16,CLI-007,Diego Alejandro Flores Díaz,SUC-02,Lima Norte,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,1,195.00,195.00,Yape / Plin,Completada
+TX-2025388,2026-12-14,CLI-020,Natalia Ponce Aguilar,SUC-06,Trujillo,PRD-004,Teclado Mecánico Redragon,Accesorios,4,165.00,660.00,Tarjeta Débito,Pendiente
+TX-2025389,2025-11-26,CLI-010,Camila Herrera Vargas,SUC-04,Huacho,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,3,290.00,870.00,Transferencia,Completada
+TX-2025390,2026-01-04,CLI-017,Renato Chávez Delgado,SUC-04,Huacho,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,1,290.00,290.00,Yape / Plin,Completada
+TX-2025094,2025-07-28,CLI-012,Gabriela Sánchez Cruz,SUC-03,Lima Sur,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,1,310.00,310.00,Efectivo,Completada
+TX-2025392,2025-05-30,CLI-001,Carlos Mendoza Quispe,SUC-03,Lima Sur,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,4,135.00,540.00,Transferencia,Completada
+TX-2025393,2025-07-20,CLI-011,Fernando Quispe Mamani,SUC-02,Lima Norte,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,2,310.00,620.00,Yape / Plin,Pendiente
+TX-2025394,2026-11-02,CLI-011,Fernando Quispe Mamani,SUC-03,Lima Sur,PRD-013,Webcam Full HD 1080p,Accesorios,4,140.00,560.00,Yape / Plin,Completada
+TX-2025395,2025-06-22,CLI-012,Gabriela Sánchez Cruz,SUC-02,Lima Norte,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Tarjeta Débito,Pendiente
+TX-2025396,2026-10-20,CLI-002,Lucía Fernández Rojas,SUC-05,Arequipa,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,1,2450.00,2450.00,Tarjeta Crédito,Completada
+TX-2025397,2026-02-27,CLI-005,Andrés Castillo Huamán,SUC-06,Trujillo,PRD-004,Teclado Mecánico Redragon,Accesorios,1,165.00,165.00,Tarjeta Débito,Completada
+TX-2025398,2025-08-12,CLI-017,Renato Chávez Delgado,SUC-04,Huacho,PRD-006,Silla Ergonómica Ejecutiva,Oficina,1,490.00,490.00,Efectivo,Pendiente
+TX-2025402,2026-09-27,CLI-017,Renato Chávez Delgado,SUC-03,Lima Sur,PRD-014,Escritorio Melamina 120cm,Oficina,3,380.00,1140.00,Transferencia,Completada
+TX-2025403,2025-03-22,CLI-012,Gabriela Sánchez Cruz,SUC-04,Huacho,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Tarjeta Débito,Completada
+TX-2025404,2026-12-02,CLI-003,Jorge Luis Paredes Vega,SUC-06,Trujillo,PRD-014,Escritorio Melamina 120cm,Oficina,1,380.00,380.00,Tarjeta Crédito,Completada
+TX-2025405,2026-01-24,CLI-013,Sebastián López Medina,SUC-05,Arequipa,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,1,290.00,290.00,Tarjeta Crédito,Completada
+TX-2025406,2025-03-26,CLI-016,Daniela Ortiz Peña,SUC-04,Huacho,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,3,110.00,330.00,Efectivo,Completada
+TX-2025407,2026-06-25,CLI-002,Lucía Fernández Rojas,SUC-02,Lima Norte,PRD-004,Teclado Mecánico Redragon,Accesorios,4,165.00,660.00,Transferencia,Completada
+TX-2025408,2025-03-18,CLI-009,Ricardo Ramírez León,SUC-05,Arequipa,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Tarjeta Débito,Completada
+TX-2025409,2025-01-17,CLI-007,Diego Alejandro Flores Díaz,SUC-05,Arequipa,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Tarjeta Crédito,Completada
+TX-2025410,2025-06-16,CLI-019,Luis Ángel Soto Cabrera,SUC-02,Lima Norte,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,4,240.00,960.00,Efectivo,Completada
+TX-2025411,2026-01-29,CLI-005,Andrés Castillo Huamán,SUC-06,Trujillo,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,1,195.00,195.00,Efectivo,Completada
+TX-2025412,2025-02-24,CLI-004,María Elena Torres Chávez,SUC-04,Huacho,PRD-004,Teclado Mecánico Redragon,Accesorios,1,165.00,165.00,Transferencia,Pendiente
+TX-2025413,2026-09-21,CLI-020,Natalia Ponce Aguilar,SUC-04,Huacho,PRD-013,Webcam Full HD 1080p,Accesorios,3,140.00,420.00,Tarjeta Crédito,Completada
+TX-2025414,2026-04-07,CLI-016,Daniela Ortiz Peña,SUC-02,Lima Norte,PRD-006,Silla Ergonómica Ejecutiva,Oficina,4,490.00,1960.00,Yape / Plin,Completada
+TX-2025415,2026-11-28,CLI-019,Luis Ángel Soto Cabrera,SUC-06,Trujillo,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,1,310.00,310.00,Efectivo,Completada
+TX-2025416,2025-09-10,CLI-003,Jorge Luis Paredes Vega,SUC-01,Lima Centro,PRD-005,Impresora Multifuncional Epson L3250,Oficina,2,780.00,1560.00,Yape / Plin,Completada
+TX-2025417,2026-02-03,CLI-011,Fernando Quispe Mamani,SUC-03,Lima Sur,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,1,620.00,620.00,Tarjeta Crédito,Completada
+TX-2025418,2026-04-01,CLI-012,Gabriela Sánchez Cruz,SUC-03,Lima Sur,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,2,620.00,1240.00,Tarjeta Crédito,Completada
+TX-2025419,2026-03-18,CLI-015,Mateo Silva Romero,SUC-05,Arequipa,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,4,135.00,540.00,Tarjeta Crédito,Completada
+TX-2025420,2025-04-02,CLI-012,Gabriela Sánchez Cruz,SUC-05,Arequipa,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,3,620.00,1860.00,Yape / Plin,Completada
+TX-2025421,2025-10-26,CLI-014,Paula Castro Espinoza,SUC-04,Huacho,PRD-013,Webcam Full HD 1080p,Accesorios,1,140.00,140.00,Efectivo,Completada
+TX-2025423,2025-10-03,CLI-010,Camila Herrera Vargas,SUC-03,Lima Sur,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Tarjeta Crédito,Completada
+TX-2025424,2026-03-22,CLI-009,Ricardo Ramírez León,SUC-04,Huacho,PRD-005,Impresora Multifuncional Epson L3250,Oficina,4,780.00,3120.00,Tarjeta Crédito,Completada
+TX-2025425,2025-09-15,CLI-008,Sofía Navarro Morales,SUC-06,Trujillo,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Efectivo,Pendiente
+TX-2025426,2025-07-20,CLI-015,Mateo Silva Romero,SUC-01,Lima Centro,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,3,55.00,165.00,Tarjeta Crédito,Completada
+TX-2025427,2025-12-07,CLI-020,Natalia Ponce Aguilar,SUC-04,Huacho,PRD-013,Webcam Full HD 1080p,Accesorios,3,140.00,420.00,Yape / Plin,Completada
+TX-2025429,2026-05-06,CLI-011,Fernando Quispe Mamani,SUC-02,Lima Norte,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,3,310.00,930.00,Transferencia,Completada
+TX-2025430,2026-08-13,CLI-008,Sofía Navarro Morales,SUC-03,Lima Sur,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,3,310.00,930.00,Yape / Plin,Completada
+TX-2025431,2025-04-27,CLI-019,Luis Ángel Soto Cabrera,SUC-02,Lima Norte,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Efectivo,Completada
+TX-2025432,2026-04-18,CLI-007,Diego Alejandro Flores Díaz,SUC-04,Huacho,PRD-013,Webcam Full HD 1080p,Accesorios,3,140.00,420.00,Tarjeta Crédito,Completada
+TX-2025433,2026-11-21,CLI-016,Daniela Ortiz Peña,SUC-02,Lima Norte,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,3,110.00,330.00,Tarjeta Débito,Completada
+TX-2025435,2026-09-05,CLI-016,Daniela Ortiz Peña,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,4,310.00,1240.00,Efectivo,Completada
+TX-2025436,2026-01-04,CLI-018,Alejandra Reyes Mendoza,SUC-05,Arequipa,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,1,110.00,110.00,Tarjeta Crédito,Completada
+TX-2025437,2026-11-05,CLI-012,Gabriela Sánchez Cruz,SUC-02,Lima Norte,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,1,110.00,110.00,Efectivo,Completada
+TX-2025438,2025-12-06,CLI-014,Paula Castro Espinoza,SUC-01,Lima Centro,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,1,2450.00,2450.00,Transferencia,Completada
+TX-2025439,2026-06-07,CLI-017,Renato Chávez Delgado,SUC-05,Arequipa,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Yape / Plin,Completada
+TX-2025440,2026-02-05,CLI-015,Mateo Silva Romero,SUC-06,Trujillo,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Transferencia,Completada
+TX-2025441,2026-05-10,CLI-004,María Elena Torres Chávez,SUC-03,Lima Sur,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,1,310.00,310.00,Tarjeta Crédito,Completada
+TX-2025442,2025-12-23,CLI-010,Camila Herrera Vargas,SUC-03,Lima Sur,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Efectivo,Completada
+TX-2025443,2025-12-23,CLI-016,Daniela Ortiz Peña,SUC-01,Lima Centro,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,4,290.00,1160.00,Transferencia,Completada
+TX-2025444,2025-11-04,CLI-002,Lucía Fernández Rojas,SUC-06,Trujillo,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,1,620.00,620.00,Transferencia,Completada
+TX-2025445,2026-11-25,CLI-006,Valeria Gutiérrez Salazar,SUC-06,Trujillo,PRD-004,Teclado Mecánico Redragon,Accesorios,2,165.00,330.00,Efectivo,Completada
+TX-2025446,2025-12-05,CLI-018,Alejandra Reyes Mendoza,SUC-04,Huacho,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,2,290.00,580.00,Yape / Plin,Completada
+TX-2025447,2025-07-10,CLI-014,Paula Castro Espinoza,SUC-04,Huacho,PRD-001,Laptop Lenovo IdeaPad 15,Tecnología,2,2450.00,4900.00,Yape / Plin,Pendiente
+TX-2025449,2025-03-06,CLI-019,Luis Ángel Soto Cabrera,SUC-01,Lima Centro,PRD-013,Webcam Full HD 1080p,Accesorios,2,140.00,280.00,Transferencia,Completada
+TX-2025450,2025-07-21,CLI-015,Mateo Silva Romero,SUC-01,Lima Centro,PRD-005,Impresora Multifuncional Epson L3250,Oficina,4,780.00,3120.00,Efectivo,Completada
+TX-2025451,2026-09-04,CLI-013,Sebastián López Medina,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,1,310.00,310.00,Transferencia,Completada
+TX-2025452,2026-04-14,CLI-020,Natalia Ponce Aguilar,SUC-02,Lima Norte,PRD-014,Escritorio Melamina 120cm,Oficina,3,380.00,1140.00,Efectivo,Pendiente
+TX-2025453,2025-03-28,CLI-005,Andrés Castillo Huamán,SUC-03,Lima Sur,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,2,620.00,1240.00,Transferencia,Completada
+TX-2025454,2025-07-07,CLI-012,Gabriela Sánchez Cruz,SUC-06,Trujillo,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Yape / Plin,Pendiente
+TX-2025455,2025-05-22,CLI-019,Luis Ángel Soto Cabrera,SUC-04,Huacho,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,2,310.00,620.00,Yape / Plin,Pendiente
+TX-2025456,2026-12-12,CLI-006,Valeria Gutiérrez Salazar,SUC-05,Arequipa,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Transferencia,Completada
+TX-2025457,2025-07-11,CLI-011,Fernando Quispe Mamani,SUC-04,Huacho,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Transferencia,Completada
+TX-2025458,2026-05-12,CLI-005,Andrés Castillo Huamán,SUC-02,Lima Norte,PRD-014,Escritorio Melamina 120cm,Oficina,4,380.00,1520.00,Efectivo,Pendiente
+TX-2025459,2026-10-31,CLI-016,Daniela Ortiz Peña,SUC-04,Huacho,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,4,110.00,440.00,Yape / Plin,Completada
+TX-2025460,2026-05-16,CLI-006,Valeria Gutiérrez Salazar,SUC-01,Lima Centro,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Tarjeta Débito,Completada
+TX-2025461,2025-02-03,CLI-009,Ricardo Ramírez León,SUC-02,Lima Norte,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Tarjeta Débito,Completada
+TX-2025462,2026-08-03,CLI-016,Daniela Ortiz Peña,SUC-05,Arequipa,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,1,135.00,135.00,Efectivo,Completada
+TX-2025463,2025-10-02,CLI-018,Alejandra Reyes Mendoza,SUC-03,Lima Sur,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,1,135.00,135.00,Yape / Plin,Pendiente
+TX-2025464,2025-08-12,CLI-014,Paula Castro Espinoza,SUC-01,Lima Centro,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,2,195.00,390.00,Transferencia,Completada
+TX-2025465,2026-04-06,CLI-009,Ricardo Ramírez León,SUC-03,Lima Sur,PRD-014,Escritorio Melamina 120cm,Oficina,1,380.00,380.00,Yape / Plin,Completada
+TX-2025466,2025-08-31,CLI-007,Diego Alejandro Flores Díaz,SUC-06,Trujillo,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,3,240.00,720.00,Efectivo,Completada
+TX-2025467,2025-06-19,CLI-020,Natalia Ponce Aguilar,SUC-02,Lima Norte,PRD-013,Webcam Full HD 1080p,Accesorios,2,140.00,280.00,Tarjeta Débito,Completada
+TX-2025468,2026-08-07,CLI-012,Gabriela Sánchez Cruz,SUC-05,Arequipa,PRD-005,Impresora Multifuncional Epson L3250,Oficina,2,780.00,1560.00,Transferencia,Completada
+TX-2025469,2025-10-24,CLI-019,Luis Ángel Soto Cabrera,SUC-03,Lima Sur,PRD-014,Escritorio Melamina 120cm,Oficina,1,380.00,380.00,Tarjeta Débito,Completada
+TX-2025470,2025-03-02,CLI-009,Ricardo Ramírez León,SUC-06,Trujillo,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,2,55.00,110.00,Tarjeta Débito,Completada
+TX-2025471,2025-11-26,CLI-008,Sofía Navarro Morales,SUC-06,Trujillo,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,4,310.00,1240.00,Tarjeta Débito,Pendiente
+TX-2025472,2026-10-10,CLI-009,Ricardo Ramírez León,SUC-06,Trujillo,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,4,310.00,1240.00,Yape / Plin,Completada
+TX-2025473,2026-10-11,CLI-003,Jorge Luis Paredes Vega,SUC-04,Huacho,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Transferencia,Completada
+TX-2025475,2025-03-06,CLI-018,Alejandra Reyes Mendoza,SUC-04,Huacho,PRD-004,Teclado Mecánico Redragon,Accesorios,4,165.00,660.00,Tarjeta Débito,Completada
+TX-2025476,2025-10-02,CLI-011,Fernando Quispe Mamani,SUC-03,Lima Sur,PRD-006,Silla Ergonómica Ejecutiva,Oficina,2,490.00,980.00,Efectivo,Completada
+TX-2025477,2025-12-18,CLI-002,Lucía Fernández Rojas,SUC-01,Lima Centro,PRD-002,Monitor Samsung 24 pulgadas,Tecnología,4,620.00,2480.00,Tarjeta Crédito,Completada
+TX-2025479,2026-10-28,CLI-010,Camila Herrera Vargas,SUC-02,Lima Norte,PRD-014,Escritorio Melamina 120cm,Oficina,3,380.00,1140.00,Tarjeta Crédito,Completada
+TX-2025480,2025-09-14,CLI-003,Jorge Luis Paredes Vega,SUC-03,Lima Sur,PRD-011,Antivirus Kaspersky Total Security,Software & Licencias,2,110.00,220.00,Tarjeta Crédito,Completada
+TX-2025481,2026-10-03,CLI-010,Camila Herrera Vargas,SUC-06,Trujillo,PRD-012,Audífonos HyperX Cloud Stinger,Accesorios,2,195.00,390.00,Yape / Plin,Completada
+TX-2025482,2025-04-08,CLI-001,Carlos Mendoza Quispe,SUC-02,Lima Norte,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,1,290.00,290.00,Tarjeta Débito,Pendiente
+TX-2025483,2025-08-20,CLI-017,Renato Chávez Delgado,SUC-06,Trujillo,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,1,290.00,290.00,Tarjeta Crédito,Completada
+TX-2025484,2025-05-04,CLI-014,Paula Castro Espinoza,SUC-06,Trujillo,PRD-003,Mouse Inalámbrico Logitech M185,Accesorios,4,55.00,220.00,Tarjeta Crédito,Completada
+TX-2025485,2026-01-28,CLI-003,Jorge Luis Paredes Vega,SUC-06,Trujillo,PRD-013,Webcam Full HD 1080p,Accesorios,1,140.00,140.00,Tarjeta Crédito,Completada
+TX-2025486,2026-01-12,CLI-010,Camila Herrera Vargas,SUC-02,Lima Norte,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,2,310.00,620.00,Tarjeta Débito,Completada
+TX-2025487,2026-06-28,CLI-019,Luis Ángel Soto Cabrera,SUC-01,Lima Centro,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,2,240.00,480.00,Yape / Plin,Completada
+TX-2025490,2025-11-19,CLI-005,Andrés Castillo Huamán,SUC-02,Lima Norte,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Tarjeta Débito,Pendiente
+TX-2025491,2026-09-08,CLI-020,Natalia Ponce Aguilar,SUC-06,Trujillo,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,3,240.00,720.00,Tarjeta Crédito,Completada
+TX-2025492,2025-07-30,CLI-017,Renato Chávez Delgado,SUC-05,Arequipa,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,2,135.00,270.00,Yape / Plin,Completada
+TX-2025493,2026-10-24,CLI-002,Lucía Fernández Rojas,SUC-02,Lima Norte,PRD-008,Router Wi-Fi 6 TP-Link AX1800,Redes & Conectividad,4,290.00,1160.00,Tarjeta Crédito,Completada
+TX-2025494,2026-05-27,CLI-020,Natalia Ponce Aguilar,SUC-01,Lima Centro,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,1,135.00,135.00,Transferencia,Completada
+TX-2025495,2025-05-16,CLI-013,Sebastián López Medina,SUC-05,Arequipa,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,3,310.00,930.00,Efectivo,Completada
+TX-2025496,2026-04-28,CLI-003,Jorge Luis Paredes Vega,SUC-01,Lima Centro,PRD-010,Licencia Microsoft 365 Personal 1 Año,Software & Licencias,1,240.00,240.00,Tarjeta Crédito,Completada
+TX-2025497,2025-08-09,CLI-002,Lucía Fernández Rojas,SUC-01,Lima Centro,PRD-013,Webcam Full HD 1080p,Accesorios,4,140.00,560.00,Efectivo,Completada
+TX-2025498,2026-10-06,CLI-017,Renato Chávez Delgado,SUC-04,Huacho,PRD-007,Disco SSD NVMe 1TB Kingston,Tecnología,4,310.00,1240.00,Tarjeta Crédito,Pendiente
+TX-2025499,2026-07-05,CLI-020,Natalia Ponce Aguilar,SUC-02,Lima Norte,PRD-005,Impresora Multifuncional Epson L3250,Oficina,1,780.00,780.00,Transferencia,Completada
+TX-2025500,2026-06-08,CLI-007,Diego Alejandro Flores Díaz,SUC-02,Lima Norte,PRD-009,Switch Gigabit 8 Puertos,Redes & Conectividad,3,135.00,405.00,Yape / Plin,Pendiente
